@@ -1,0 +1,22 @@
+<!--Plinth for 3dOject -->
+    <a-box id="plinth" position="2.785 1.016 -3.403" scale="0.5  2 0.5" color="black"></a-box>
+    <!-- sound on Plinth-->
+    <!-- Box to place all the media items on -->
+    <a-box id="audio1" scale=".6 .6 0.05" position="2.776 1.711 -3.172" rotation="0 0 0" src="#tv_background"
+      shader="flat">
+      <!-- Sound track and Image of art work -->
+      <a-plane id="track1" sound="src:#skelly" scale="0.512 0.683 0" position="-0.006 0.070 0.6"
+        shader="flat"></a-plane>
+      <a-plane id=”infobox” position="0 0.053 0.644" scale="0.680 3.000 0.01" width=".8" height=".25" color="black"
+        transparent="true" opacity="1">
+        <a-entity color="#191817" text="value: Bob the Skeleton \n \n CAIRO, EGYPT; align:center"
+          position="0 0.007 11.958" scale="2.200 0.800 1.273" shader="flat">
+        </a-entity>
+      </a-plane>
+      <!-- Play Button image -->
+      <a-plane id="playbox" src="#play" scale="0.12 0.12 0.01" position="-0.35 -0.4 0.6" shader="flat"
+        transparent="true" songplayer1></a-plane>
+      <!-- Stop Button image -->
+      <a-plane id="stopbox" src="#stop" scale="0.12 0.12 0.01" position="0.350 -0.4 0.6" shader="flat"
+        transparent="true" songstopper1> </a-plane>
+    </a-box> <!-- Closing the Box that holds the media items -->
